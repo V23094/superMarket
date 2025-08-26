@@ -1,0 +1,275 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+body{
+    font-family: "Poppins", sans-serif;
+}
+a{
+    text-decoration: none;
+    color: #000;
+}
+.fade-in {
+  opacity: 1;
+}
+
+.fade-out {
+  opacity: 0;
+}
+.login-p label, .login-p input{
+    font-size: 15px;
+    margin-bottom: 5px;
+}
+.dropdown-menu{
+    border-radius: 0px;
+    border: 0px;
+}
+.dropdown-menu a{
+    color: rgb(94 94 94) !important;
+}
+.dropdown-menu a:hover{
+    color: #000 !important;
+}
+.com-btn-clr{
+    background-color: #eb1414;
+}
+
+.com-btn{
+    background-color: #eb1414;
+    font-size: 14px;
+    font-weight: 500;
+    text-transform: uppercase;
+}
+
+.com-bc li{
+    font-size: 15px;
+    color: #000;
+}
+.com-bc a{
+    text-decoration: none;
+    color: rgb(88, 91, 94);
+    font-size: 15px;
+}
+.com-bc a:hover{
+    text-decoration: underline;
+}
+.com-head{
+    font-size: 40px;
+    font-weight: 600;
+    text-align: center;
+}
+.sort-sec h5{
+    font-size: 25px;
+    font-weight: 300;
+}
+.pro-header a{
+    color: #fff;
+}
+.all-product h5 {
+    font-size: 18px;
+}
+.all-product .btn-dark{
+    font-size: 13px;
+    font-weight: 500;
+    text-transform: uppercase;
+}
+.pro-brand {
+    font-size: 30px;
+    font-weight: 700;
+}
+.pro-links a{
+    font-size: 14px;
+    font-weight: 500;
+}
+.pro-links a:hover, .pro-links a:focus, .pro-brand:hover {
+    color: #fff;
+}
+.pro-banner{
+    height: calc(100vh - 103px);
+    background-position: center;
+    background-size: cover;
+    transition: opacity 0.5s ease-in-out;
+    /* opacity: 0; */
+    display: flex;
+    align-items: center;
+    color: #fff;
+}
+.banner-con{
+    background-color: rgba(0, 0, 0, 0.5);
+    border-radius: 10px;
+    padding: 25px;
+}
+.banner-con h1{
+    font-size: 55px;
+    font-weight: 600;
+    line-height: 1.2;
+}
+.banner-con h2{
+    font-size: 25px;
+    font-weight: 500;
+    line-height: 1.3;
+    margin-bottom: 20px;
+}
+.banner-con h3{
+    font-size: 18px;
+    font-weight: 500;
+}
+.ban-btn{
+    font-size: 13px;
+    font-weight: 500;
+    text-transform: uppercase;
+}
+.banner-con button{
+    background-color : #eb1414;
+    font-size: 15px;
+    font-weight: 500;
+    border-radius: 30px;
+    padding: 10px 25px;
+}
+.pro-info h4{
+    font-size: 16px;
+    font-weight: 600;
+    margin-bottom: 5px;
+}
+.pro-info p{
+    font-size: 13px;
+    font-weight: 500;
+    margin: 0;
+}
+.pro-info i{
+    font-size: 25px;
+    font-weight: 500;
+    margin: 0;
+}
+.slick-slide{
+    height: 100%;
+}
+.best-d h2{
+    font-size: 30px;
+    font-weight: 600;
+    margin-bottom: 40px;
+}
+.best-d button {
+    font-size: 13px;
+    text-transform: uppercase;
+}
+.all-pro img {
+    width: 100%;
+    height: 240px;
+    border-radius: 10px;
+}
+.best-d img{
+    width: 100%;
+    height: 180px;
+    border-radius: 10px;
+}
+.best-d p, .com-p{
+    font-size: 13px;
+    font-weight: 500;
+    color: #eb1414;
+}
+.best-d h5{
+    font-size: 16px;
+    font-weight: 600;
+}
+.best-d button{
+    font-size: 13px;
+    font-weight: 500;
+    padding: 8px 20px;
+    border-radius: 5px;
+}
+.wine-sec{
+    background-image: linear-gradient(to top, rgba(0, 0, 0, 0.8), transparent), url('../public/assets/whine_banner.png');
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    padding: 50px;
+    color: #fff;
+    height: 500px;
+    align-content: center;
+}
+.wine-sec h2{
+    font-size: 25px;
+    /* margin-bottom: 20px; */
+}
+.wine-sec h4{
+    font-size: 25px;
+}
+.wine-sec h1{
+    font-size: 60px;
+}
+.wine-sec p{
+    font-size: 14px;
+    font-weight: 300;
+    margin-left: 10px;
+}
+.clean-sup{
+    background-image: linear-gradient(to top, rgba(0, 0, 0, 0.9), transparent), url('../public/assets/cleaning_sub_banner.png');
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    padding: 30px;
+    color: #fff;
+    height: 500px;
+    align-content: center;
+}
+.clean-sup h2{
+    font-size: 25px;
+    margin-bottom: 20px;
+}
+.clean-sup h4{
+    font-size: 25px;
+}
+.clean-sup h1{
+    font-size: 60px;
+}
+.clean-sup small {
+    font-size: 15px;
+    margin-left: 10px;
+}
+.product-cat img{
+    height: 200px;
+}
+.product-cat h4{
+    margin: 0;
+    margin-top: 20px;
+    font-size: 16px;
+    font-weight: 500;
+}
+.cart-items span {
+    font-size: 13px;
+    font-weight: 500;
+}
+.bill-details h4{
+    font-size: 18px;
+}
+.pay-sec h5{
+    font-size: 15px;
+    font-weight: 500;
+    margin: 0;
+}
+.bill-details p, .del-addr p{
+    font-size: 13px;
+    font-weight: 500;
+    margin: 0;
+    color: #424242;
+    margin-bottom: 5px;
+}
+.del-addr h4 {
+    font-size: 18px;
+}
+.addr-box{
+    border: 1px dotted #242424;
+}
+.addr-box button {
+    font-size: 14px;
+    border-radius: 0;
+}
+.del-cart{
+    cursor: pointer;
+}
+.cart-alert{
+    font-size: 13px;
+    font-weight: 500;
+}
+.foo-txt{
+    font-size: 14px;
+}

@@ -1,0 +1,301 @@
+{
+  "BestDeals":[
+    {
+    "id": "2",
+    "itemimg": "./assets/Best_s_001.png",
+    "itemname": "Hand Cream",
+    "price": "2.99"
+  },
+  {
+    "id": "3",
+    "itemimg": "./assets/Best_s_002.png",
+    "itemname": "Harbel Tea 16ct.",
+    "price": "3.99"
+  },
+  {
+    "id": "4",
+    "itemimg": "./assets/Best_s_003.png",
+    "itemname": "Strawberries - 1lb",
+    "price": "44.49"
+  },
+  {
+    "id": "5",
+    "itemimg": "./assets/Best_s_004.png",
+    "itemname": "Hass Avocadas",
+    "price": "2.69"
+  },
+  {
+    "id": "6",
+    "itemimg": "./assets/Best_s_005.png",
+    "itemname": "Boneless Chicken",
+    "price": "4.04"
+  }
+],
+  "AllProducts":[
+    {
+      "ProductName": "Olive Oil",
+      "Price": "4.99",
+      "imgurl": "./assets/all_pro_002.jpg",
+      "id": "1"
+    },
+    {
+      "ProductName": "Organic White Rice",
+      "Price": "4.99",
+      "imgurl": "./assets/all_pro_003.jpg",
+      "id": "2"
+    },
+    {
+      "ProductName": "Organic Black Rice",
+      "Price": "4.99",
+      "imgurl": "./assets/all_pro_001.jpg",
+      "id": "3"
+    },
+    {
+      "ProductName": "Organic Brown Rice",
+      "Price": "4.99",
+      "imgurl": "./assets/all_pro_004.jpg",
+      "id": "4"
+    },
+    {
+      "ProductName": "Dark Chocolate Bar",
+      "Price": "2.99",
+      "imgurl": "./assets/all_pro_005.jpg",
+      "id": "5"
+    },
+    {
+      "ProductName": "Milk Chocolate Bar",
+      "Price": "2.99",
+      "imgurl": "./assets/all_pro_006.jpg",
+      "id": "6"
+    },
+    {
+      "ProductName": "Speghetti",
+      "Price": "4.99",
+      "imgurl": "./assets/all_pro_007.jpg",
+      "id": "7"
+    }
+  ],
+  "wine":[
+    {
+    "imgurl":"./assets/all_pro_002.jpg",
+    "productName":"Chinon Rose 750ml.",
+    "price":"13.99"
+    },
+    {
+    "imgurl":"./assets/all_pro_002.jpg",
+    "productName":"Cabernet 750ml.",
+    "price":"14.99"
+    },
+    {
+    "imgurl":"./assets/all_pro_002.jpg",
+    "productName":"Sauvignon Blanc 750 ml.",
+    "price":"14.99"
+    },
+    {
+    "imgurl":"./assets/all_pro_002.jpg",
+    "productName":"Chardonnay 750 ml.",
+    "price":"14.99"
+    },
+    {
+    "imgurl":"./assets/all_pro_002.jpg",
+    "productName":"Lux Rose 750 ml.",
+    "price":"14.99"
+    }
+  ],
+  "veg":[
+    {
+      "imgurl":"./assets/Veg/V_001.jpg",
+      "productName":"Lancaster Farm Fresh Carrots - 1lb",
+      "price":"5.99"
+    },
+    {
+      "imgurl":"./assets/Veg/V_002.jpg",
+      "productName":"Red Greenhouse Bell Pepper - 1lb",
+      "price":"4.49"
+    },
+    {
+      "imgurl":"./assets/Veg/V_003.jpg",
+      "productName":"Beefsteak Tomatoes, Large -1lb",
+      "price":"5.99"
+    },
+    {
+      "imgurl":"./assets/Veg/V_004.jpg",
+      "productName":"Greenhouse Cucumber - 1lb",
+      "price":"0.99"
+    },
+    {
+      "imgurl":"./assets/Veg/V_005.jpg",
+      "productName":"Fresh Beans - 1lb",
+      "price":"2.69"
+    }
+  ],
+  "drinks":[
+    {
+      "imgurl":"./assets/Soft_Drinks/sd_001.jpg",
+      "productName":"Fresh-Squeezed Orange Juice, 64 oz.",
+      "price":"6.29"
+    },
+    {
+      "imgurl":"./assets/Soft_Drinks/sd_002.jpg",
+      "productName":"Greenland Water Bottle 64 oz.",
+      "price":"2.99"
+    },
+    {
+      "imgurl":"./assets/Soft_Drinks/sd_003.jpg",
+      "productName":"Raspberry Flavor Soda",
+      "price":"6.99"
+    },
+    {
+      "imgurl":"./assets/Soft_Drinks/sd_004.jpg",
+      "productName":"Lemon Flavor Soda",
+      "price":"6.99"
+    },
+    {
+      "imgurl":"./assets/Soft_Drinks/sd_005.jpg",
+      "productName":"Cola Flavor Soda",
+      "price":"6.99"
+    }
+  ],
+  "bakery":[
+    {
+      "imgurl":"./assets/Bakery/B_001.jpg",
+      "productName":"Soft-Baked Chocolate Chunk Cookies 4 ct.",
+      "price":"5.99"
+    },
+    {
+      "imgurl":"./assets/Bakery/B_002.jpg",
+      "productName":"Chocolate Fudge Brownies",
+      "price":"5.99"
+    },
+    {
+      "imgurl":"./assets/Bakery/B_003.jpg",
+      "productName":"Banana Chocolate Chip Pound Cake",
+      "price":"5.99"
+    },
+    {
+      "imgurl":"./assets/Bakery/B_004.jpg",
+      "productName":"Oven-Ready Chocolate Croissants 4 ct.",
+      "price":"5.99"
+    },
+    {
+      "imgurl":"./assets/Bakery/B_005.jpg",
+      "productName":"Oven-Ready Butter Croissants 4 ct.",
+      "price":"6.99"
+    }
+  ],
+  "meat":[
+    {
+      "imgurl":"./assets/Meats/M_001.jpg",
+      "productName":"Boneless Chicken Thighs - 1lb",
+      "price":"4.04"
+    },
+    {
+      "imgurl":"./assets/Meats/M_002.jpg",
+      "productName":"Italian Chicken Sausage - 1lb",
+      "price":"6.99"
+    },
+    {
+      "imgurl":"./assets/Meats/M_003.jpg",
+      "productName":"Beef Fillet - 1lb",
+      "price":"9.99"
+    },
+    {
+      "imgurl":"./assets/Meats/M_004.jpg",
+      "productName":"Boneless Chicken Breasts - 1lb",
+      "price":"8.49"
+    },
+    {
+      "imgurl":"./assets/Meats/M_005.jpg",
+      "productName":"Steak A-La-Minute - 1lb",
+      "price":"9.99"
+    }
+  ],
+  "cleanSuplies":[
+    {
+      "imgurl":"./assets/C_Sup/CS_001.jpg",
+      "productName":"Floor Liquid Cleaner",
+      "price":"5.99"
+    },
+    {
+      "imgurl":"./assets/C_Sup/CS_002.jpg",
+      "productName":"Toilet Paper, 100 sheets",
+      "price":"5.84"
+    },
+    {
+      "imgurl":"./assets/C_Sup/CS_003.jpg",
+      "productName":"Cleaning Sponge",
+      "price":"0.99"
+    },
+    {
+      "imgurl":"./assets/C_Sup/CS_004.jpg",
+      "productName":"Multi-Purpose Cleaner, Lemon",
+      "price":"2.99"
+    }
+  ],
+  "HomeandKitchen":[
+    {
+      "imgurl":"./assets/HandK/HK_001.jpg",
+      "productName":"Olive Oil",
+      "price":"4.99"
+    },
+    {
+      "imgurl":"./assets/HandK/HK_002.jpg",
+      "productName":"Wooden Cutting Board",
+      "price":"5.99"
+    },
+    {
+      "imgurl":"./assets/HandK/HK_003.jpg",
+      "productName":"Fluorescent Light Bulb 26W",
+      "price":"0.99"
+    },
+    {
+      "imgurl":"./assets/HandK/HK_004.jpg",
+      "productName":"Glass Bowl",
+      "price":"15.99"
+    }
+  ],
+  "TeaProducts":[
+    {
+      "imgurl":"./assets/Tea/T_001.jpg",
+      "productName":"Chamomile Tea 16 ct.",
+      "price":"3.99"
+    },
+    {
+      "imgurl":"./assets/Tea/T_002.jpg",
+      "productName":"Herbal Tea 16 ct.",
+      "price":"3.99"
+    },
+    {
+      "imgurl":"./assets/Tea/T_003.jpg",
+      "productName":"Black Tea 16 ct.",
+      "price":"3.59"
+    },
+    {
+      "imgurl":"./assets/Tea/T_004.jpg",
+      "productName":"White Tea 16 ct.",
+      "price":"3.99"
+    }
+  ],
+  "CoffeeProducts":[
+    {
+      "imgurl":"./assets/Coffee/CF_001.jpg",
+      "productName":"Instant Coffee, Rich Aroma.",
+      "price":"8.99"
+    },
+    {
+      "imgurl":"./assets/Coffee/CF_002.jpg",
+      "productName":"Decaffeinated Instant Coffee, Rich Aroma.",
+      "price":"8.09"
+    },
+    {
+      "imgurl":"./assets/Coffee/CF_003.jpg",
+      "productName":"Vietnam Blend Whole Bean Coffee.",
+      "price":"12.99"
+    },
+    {
+      "imgurl":"./assets/Coffee/CF_004.jpg",
+      "productName":"Colombian, Ground Coffee.",
+      "price":"11.99"
+    }
+  ]
+}
